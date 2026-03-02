@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ponto de Cultura Tenda Santa Barbára Padroeiro São Raimundo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Open Sans', sans-serif;
+background:#F5E6CC;
+color:#333;
+}
+
+/* MENU */
+header{
+background:#8B5E3C;
+padding:20px 0;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#F5E6CC;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Playfair Display', serif;
+font-size:50px;
+}
+
+.hero p{
+margin-top:20px;
+font-size:20px;
+}
+
+.btn{
+margin-top:30px;
+padding:12px 25px;
+background:#C1440E;
+color:white;
+text-decoration:none;
+border-radius:5px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#2E7D32;
+}
+
+/* SECTIONS */
+section{
+padding:100px 20px;
+text-align:center;
+}
+
+section h2{
+font-family:'Playfair Display', serif;
+font-size:35px;
+margin-bottom:30px;
+color:#8B5E3C;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+/* PROJETOS */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* DEPOIMENTOS */
+.depoimentos{
+background:#8B5E3C;
+color:white;
+}
+
+/* CONTATO */
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:500px;
+margin:auto;
+}
+
+input, textarea{
+padding:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#C1440E;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2E7D32;
+}
+
+/* FOOTER */
+footer{
+background:#333;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#artes">Artes</a>
+<a href="#projetos">Projetos</a>
+<a href="#agenda">Agenda</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Ponto de Cultura Tenda Santa Barbára Padroeiro São Raimundo</h1>
+<p>Preservando nossa tradição, valorizando nossa arte</p>
+<a href="#sobre" class="btn">Conheça Nossa História</a>
+</div>
+
+<section id="sobre">
+<div class="container">
+<h2>Sobre Nós</h2>
+<p>Somos um Ponto de Cultura dedicado à preservação das tradições culturais, artes visuais e artesanato da nossa comunidade. Realizamos oficinas, exposições e eventos que fortalecem nossa identidade cultural.</p>
+</div>
+</section>
+
+<section id="artes">
+<div class="container">
+<h2>Artes Visuais e Artesanato</h2>
+<div class="galeria">
+<img src="https://images.unsplash.com/photo-1520697222865-7a6e7e1b24d6">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+<img src="https://images.unsplash.com/photo-1504198266285-165a2d3bfb93">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7">
+</div>
+</div>
+</section>
+
+<section id="projetos">
+<div class="container">
+<h2>Projetos Culturais</h2>
+<div class="cards">
+<div class="card">
+<h3>Oficinas Artísticas</h3>
+<p>Formação em pintura, escultura e artesanato tradicional.</p>
+</div>
+<div class="card">
+<h3>Feiras Culturais</h3>
+<p>Exposição e comercialização de produtos artesanais.</p>
+</div>
+<div class="card">
+<h3>Eventos Comunitários</h3>
+<p>Apresentações culturais e festivais tradicionais.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="agenda">
+<div class="container">
+<h2>Agenda Cultural</h2>
+<p>📅 Março - Oficina de Pintura Cultural</p>
+<p>📅 Abril - Feira de Artesanato</p>
+<p>📅 Maio - Festival Cultural</p>
+</div>
+</section>
+
+<section class="depoimentos">
+<div class="container">
+<h2>Depoimentos</h2>
+<p>"Esse ponto de cultura transformou nossa comunidade!"</p>
+<p>"Aqui mantemos viva nossa tradição."</p>
+</div>
+</section>
+
+<section id="contato">
+<div class="container">
+<h2>Contato</h2>
+<form>
+<input type="text" placeholder="Seu Nome">
+<input type="email" placeholder="Seu Email">
+<textarea rows="4" placeholder="Sua Mensagem"></textarea>
+<button type="submit">Enviar Mensagem</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Ponto de Cultura Tenda Santa Barbára Padroeiro São Raimundo - Todos os direitos reservados</p>
+</footer>
+
+<a href="https://wa.me/5500000000000" class="whatsapp" target="_blank">W</a>
+
+</body>
+</html>
